@@ -1,0 +1,462 @@
+*{
+    background-color: rgb(0, 31, 0);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.header{
+    width: 100%;
+    height: 75px;
+    background: 0lh;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    box-shadow: 0px 1px 10px
+    rgba(0,0,0,0.4);
+
+}
+
+.container{
+width: 90%;
+max-width: 1200px;
+margin: auto
+}
+
+.logo{
+    float: left;
+   
+    line-height: 75px;
+}
+
+.logo h1{
+    color :aliceblue;
+     font-weight: 400;
+     font-size: 24px;
+    cursor: default;
+    
+    }
+    
+    .menu{
+        float: right;
+        line-height: 75px;
+    }
+    .menu a{
+        color: aliceblue;
+        text-decoration: none;
+        display: inline-block;
+        padding: 10px 15px;
+        line-height: normal;
+        font-size: 14px;
+        transition: all 500ms ease;
+        border-bottom: 4px solid transparent;
+    }
+
+     .menu a:hover{
+        color: beige;
+        border-bottom: 4px solid firebrick;
+     }
+
+     .footer {
+
+    color: #fff;
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1 1 200px; 
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 18px;
+}
+
+.footer-section p,
+.footer-section li,
+.footer-section a {
+    color: #ccc;
+    font-size: 14px;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section a:hover {
+    color: #fff;
+}
+
+.footer-section.social a {
+    display: inline-block;
+    margin-right: 10px;
+    color: #ccc;
+}
+
+.footer-section.social a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    font-size: 14px;
+
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-section {
+        margin-bottom: 20px;
+    }
+    .footer-section:last-child {
+        margin-bottom: 0;
+    }
+}
+
+.resolucion {
+width: 99%;
+text-align: center;
+
+}
+
+@media (max-width:767px) {
+    .desktop {
+        display: none;
+    } 
+    .tablet {
+        display: none;
+    }
+}
+
+@media (min-width:767px) and (max-width: 990px) {
+    .desktop {
+        display: none;
+    } 
+    .movil {
+        display: none;
+    }
+}
+
+@media (max-width: 991px) {
+    .tablet {
+        display: none;
+    } 
+    .movil {
+        display: none;
+    }
+}
+
+.banner{
+    width: 100%;
+    height: 600px;
+    animation: banner 10s infinite linear alternate;
+    background-size: 100% 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(img/Brasil.png);
+}
+
+@keyframes banner{
+    0%, 20%{
+        background-image: url(img/Brasil.png);
+    }
+    25%, 45%{
+        background-image: url(img/carne.jfif);
+    }
+    50%, 70%{
+        background-image: url(img/honduras.webp);
+    }
+    75%, 100%{
+        background-image: url(img/Picanha.jpg);
+    }
+}
+
+.capa{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.info {
+    z-index: 1;
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+    background: transparent; 
+}
+
+
+.info h1{
+    color: #fff;
+    font-size: 45px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    background: transparent; 
+}
+
+.info p{
+    color: #c7c7c7;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    background: transparent; 
+}
+
+.container-form{
+width: 100%;
+max-width: 1100px;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(2,1fr);
+grid-gap: 50px;
+margin-top:90px;
+}
+
+.container-form h2{
+margin-bottom: 15px;
+font-size: 35px;
+color: white;
+}
+
+.container-form p {
+font-size: 17px;
+line-height: 1.6;
+margin-bottom: 30px;
+}
+
+.container-form a{
+font-size: 17px;
+display: inline-block;
+text-decoration: none;
+width: 100%;
+color: rgb(240, 240, 240);
+font-weight: 700;
+}
+
+.container-form i{
+
+color:orange;
+margin-right: 10px;
+
+}
+
+
+.container-form form .campo, textarea{
+width: 100%;
+padding: 15px 10px;
+font-size: 15px;
+border: 1px solid #dbdbdb;
+margin-bottom: 20px;
+border-radius: 3px ;
+outline: 0px;
+
+}
+
+.container-form form textarea{
+max-width: 530px;
+min-width: 530px;
+min-height: 140px;
+max-height: 150px;
+
+
+}
+
+.container-form .btn-enviar{
+padding: 15px;
+font-size: 16px;
+border: none;
+outline: 0px;
+background: orange;
+color:white;
+border-radius: 3px;
+cursor: pointer;
+transition: all 300ms ease;
+
+}
+.container-form .btn-enviar{
+
+background: #e39403;
+
+
+.container-form input,
+.container-form textarea {
+    color: white;
+    background-color: #111; }
+}
+
+
+.container-form input::placeholder,
+.container-form textarea::placeholder {
+    color: #ccc;
+}
+
+
+.container-form p {
+    color: white;
+}
+
+.container-form input,
+.container-form textarea {
+    color: white !important; 
+    background-color: #111; 
+    border: 1px solid #ccc;
+}
+
+.container-form input::placeholder,
+.container-form textarea::placeholder {
+    color: #ccc !important;
+}
+
+#contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+
+figure {
+  position: relative;
+  height: 250px;
+  width: 350px;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease-out;
+}
+
+
+figure:hover img {
+  transform: scale(1.1);
+}
+
+
+div[id^="capa-"] {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  transition: all 500ms ease-out;
+  opacity: 0;
+  visibility: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+figure:hover > div[id^="capa-"] {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+#capa-brasil {
+  background: rgba(0, 128, 0, 0.6);
+}
+
+#capa-honduras {
+  background: rgba(0, 102, 204, 0.6);
+}
+
+#capa-asados {
+  background: rgba(128, 0, 0, 0.6);
+}
+
+
+div[id^="capa-"] h3 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+div[id^="capa-"] p {
+  color: white;
+  font-size: 15px;
+  line-height: 1.5;
+  max-width: 240px;
+  margin: auto;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 40px 20px;
+}
+
+
+.galeria a {
+  width: 220px;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.galeria a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.galeria img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+@media screen and (max-width: 600px) {
+  .galeria {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .galeria a {
+    width: 90%;
+  }
+}
